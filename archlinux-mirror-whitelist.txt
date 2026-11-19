@@ -533,6 +533,7 @@ us.mirrors.mk
 vlst.su
 volico.mm.fcix.net
 wan.metrosg.ru
+warsaw.mirror.pkgbuild.com
 wcbmedia.io
 web.sketserv.ru
 www.miraa.jp
